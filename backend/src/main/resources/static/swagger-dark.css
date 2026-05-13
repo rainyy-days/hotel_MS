@@ -1,0 +1,106 @@
+html,
+body,
+#swagger-ui {
+  background: #0d1117 !important;
+  color: #edf3f7 !important;
+}
+
+.swagger-ui,
+.swagger-ui .info .title,
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info table,
+.swagger-ui .opblock-tag,
+.swagger-ui .opblock .opblock-summary-description,
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .parameter__name,
+.swagger-ui .parameter__type,
+.swagger-ui .response-col_status,
+.swagger-ui .response-col_description,
+.swagger-ui table thead tr td,
+.swagger-ui table thead tr th,
+.swagger-ui label,
+.swagger-ui .tab li,
+.swagger-ui .model-title,
+.swagger-ui .model,
+.swagger-ui .prop-type,
+.swagger-ui .prop-format {
+  color: #edf3f7 !important;
+}
+
+.swagger-ui .topbar,
+.swagger-ui .scheme-container,
+.swagger-ui .opblock,
+.swagger-ui .models,
+.swagger-ui section.models,
+.swagger-ui .dialog-ux .modal-ux,
+.swagger-ui .auth-container,
+.swagger-ui .responses-inner,
+.swagger-ui .opblock-body,
+.swagger-ui .opblock-section-header {
+  background: #161d26 !important;
+  border-color: #2d3846 !important;
+  box-shadow: none !important;
+}
+
+.swagger-ui .opblock .opblock-summary,
+.swagger-ui .model-box,
+.swagger-ui .response,
+.swagger-ui .parameters-container,
+.swagger-ui .responses-wrapper {
+  background: #111821 !important;
+  border-color: #2d3846 !important;
+}
+
+.swagger-ui input,
+.swagger-ui textarea,
+.swagger-ui select {
+  background: #1e2732 !important;
+  border-color: #2d3846 !important;
+  color: #edf3f7 !important;
+}
+
+.swagger-ui .btn,
+.swagger-ui .btn.authorize,
+.swagger-ui button {
+  background: #1e2732 !important;
+  border-color: #2fb7a2 !important;
+  color: #edf3f7 !important;
+}
+
+.swagger-ui .btn.execute {
+  background: #2fb7a2 !important;
+  border-color: #2fb7a2 !important;
+  color: #ffffff !important;
+}
+
+.swagger-ui .opblock.opblock-get {
+  background: rgba(47, 183, 162, 0.12) !important;
+  border-color: #2fb7a2 !important;
+}
+
+.swagger-ui .opblock.opblock-post {
+  background: rgba(83, 135, 245, 0.12) !important;
+  border-color: #5387f5 !important;
+}
+
+.swagger-ui .opblock.opblock-put {
+  background: rgba(247, 176, 65, 0.12) !important;
+  border-color: #f7b041 !important;
+}
+
+.swagger-ui .opblock.opblock-delete {
+  background: rgba(255, 118, 100, 0.12) !important;
+  border-color: #ff7664 !important;
+}
+
+.swagger-ui .highlight-code,
+.swagger-ui pre,
+.swagger-ui code {
+  background: #0b1016 !important;
+  color: #edf3f7 !important;
+}
+
+.swagger-ui svg {
+  fill: #edf3f7 !important;
+}
